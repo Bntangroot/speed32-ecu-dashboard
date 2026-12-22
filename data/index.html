@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Honda Motorcycle Dash</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Honda Motorcycle Dashboard</h1>
+
+    <div id="status" class="status offline">
+        ECU DISCONNECTED
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="title">RPM</span>
+            <span id="rpm" class="value">0</span>
+        </div>
+
+        <div class="card">
+            <span class="title">Speed</span>
+            <span id="speed" class="value">0 km/h</span>
+        </div>
+
+        <div class="card">
+            <span class="title">Battery</span>
+            <span id="battery" class="value">0.00 V</span>
+        </div>
+
+        <div class="card">
+            <span class="title">TPS</span>
+            <span id="tps" class="value">0 %</span>
+        </div>
+
+        <div class="card">
+            <span class="title">ECT</span>
+            <span id="ect" class="value">0 °C</span>
+        </div>
+
+        <div class="card">
+            <span class="title">IAT</span>
+            <span id="iat" class="value">0 °C</span>
+        </div>
+
+        <div class="card">
+            <span class="title">MAP</span>
+            <span id="map" class="value">0 kPa</span>
+        </div>
+
+        <div class="card">
+            <span class="title">Ambient</span>
+            <span id="ambient" class="value">0 °C</span>
+        </div>
+
+        <div class="card">
+            <span class="title">GPS</span>
+            <span id="gps" class="value">0 km/h</span>
+        </div>
+
+    </div>
+
+    <div class="packet">
+
+        <h2>ECU Information</h2>
+
+        <table>
+
+            <tr>
+                <td>Engine</td>
+                <td id="engine">-</td>
+            </tr>
+
+            <tr>
+                <td>Sidestand</td>
+                <td id="sidestand">-</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

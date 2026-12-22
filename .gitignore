@@ -1,0 +1,8 @@
+.pio/
+build/
+.vscode/
+*.bin
+*.elf
+*.hex
+*.zip
+.DS_Store
